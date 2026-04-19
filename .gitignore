@@ -1,0 +1,38 @@
+# Environment
+.env
+
+# Maven
+target/
+*.jar
+*.war
+*.ear
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# Database
+data/
+*.mv.db
+*.trace.db
+
+# Large binaries/Tools
+maven.zip
+tools/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend
+node_modules/
+dist/
+build/
+.eslintcache
+*.log
